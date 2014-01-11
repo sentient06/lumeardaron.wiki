@@ -3,7 +3,9 @@
 *[http://www.realelvish.net/calendars_of_arda.php]
 
 =Tengwar=
-*[http://www.elvenesse.net/index.php]
 *Detailed mapping of Tengwar Annatar:
 **[http://www.azfonts.net/load_font/tnganb.html]
 **[http://jrgraphix.net/r/Unicode/0020-007F]
+
+=Other=
+*[http://www.elvenesse.net/index.php]

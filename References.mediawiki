@@ -1,3 +1,9 @@
+=Tolkien calendars=
+*[http://www.elvish.org/gwaith/calendars.htm]
 *[http://www.realelvish.net/calendars_of_arda.php]
-*[http://www.azfonts.net/load_font/tnganb.html]
-*[http://jrgraphix.net/r/Unicode/0020-007F]
+
+=Tengwar=
+*[http://www.elvenesse.net/index.php]
+*Detailed mapping of Tengwar Annatar:
+**[http://www.azfonts.net/load_font/tnganb.html]
+**[http://jrgraphix.net/r/Unicode/0020-007F]

@@ -6,11 +6,13 @@
 *Detailed mapping of Tengwar Annatar:
 **[http://www.azfonts.net/load_font/tnganb.html]
 **[http://jrgraphix.net/r/Unicode/0020-007F]
+*Unicode mappings of special characters to use in JavaScript for proper tengwar rendering:
+**[http://www.onjava.com/pub/a/actionscript/excerpts/actionscript-for-flash/appendix-b.html]
 
 =Gregorian and Julian calendars=
-[http://www.bibleinterp.com/opeds/why_3530.shtml]
-[http://didyouknow.org/calendar/]
-[https://en.wikipedia.org/wiki/Gregorian_calendar]
+*[http://www.bibleinterp.com/opeds/why_3530.shtml]
+*[http://didyouknow.org/calendar/]
+*[https://en.wikipedia.org/wiki/Gregorian_calendar]
 
 =Other=
 *[http://www.elvenesse.net/index.php]

@@ -4,11 +4,14 @@
 *[http://tolkiengateway.net/wiki/Stewards%27_Reckoning]
 
 =Tengwar=
-*Detailed mapping of Tengwar Annatar:
-**[http://www.azfonts.net/load_font/tnganb.html]
-**[http://jrgraphix.net/r/Unicode/0020-007F]
-*Unicode mappings of special characters to use in JavaScript for proper tengwar rendering:
-**[http://www.onjava.com/pub/a/actionscript/excerpts/actionscript-for-flash/appendix-b.html]
+*Detailed mapping of Tengwar Annatar: [http://www.azfonts.net/load_font/tnganb.html]
+*Unicode reference: [http://jrgraphix.net/r/Unicode/0020-007F]
+*Unicode mappings of special characters to use in JavaScript for proper tengwar rendering:[http://www.onjava.com/pub/a/actionscript/excerpts/actionscript-for-flash/appendix-b.html]
+
+=Languages=
+*Quenya reference for general grammar:[http://folk.uib.no/hnohf/quenya.htm]
+*Quenya name for Gondor:[http://tolkiengateway.net/wiki/Gondor]
+*Sindarin months for Gondor calendars:[http://elvenesse.net/blog/months-of-the-year-in-elvish/]
 
 =Gregorian and Julian calendars=
 *[http://www.bibleinterp.com/opeds/why_3530.shtml]

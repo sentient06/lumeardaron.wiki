@@ -1,7 +1,7 @@
 =Tolkien calendars=
-*[http://www.elvish.org/gwaith/calendars.htm]
-*[http://www.realelvish.net/calendars_of_arda.php]
-*[http://tolkiengateway.net/wiki/Stewards%27_Reckoning]
+*Naming and overview: [http://www.realelvish.net/calendars_of_arda.php]
+*Steward's reckoning: [http://tolkiengateway.net/wiki/Stewards%27_Reckoning]
+*Reference 2 (see site): [http://www.elvish.org/gwaith/calendars.htm]
 
 =Tengwar=
 *Detailed mapping of Tengwar Annatar: [http://www.azfonts.net/load_font/tnganb.html]
@@ -14,6 +14,6 @@
 *Sindarin months for Gondor calendars:[http://elvenesse.net/blog/months-of-the-year-in-elvish/]
 
 =Gregorian and Julian calendars=
-*[http://www.bibleinterp.com/opeds/why_3530.shtml]
-*[http://didyouknow.org/calendar/]
-*[https://en.wikipedia.org/wiki/Gregorian_calendar]
+*BCE/CE Dating System: [http://www.bibleinterp.com/opeds/why_3530.shtml]
+*General information of Gregorian calendar: [http://didyouknow.org/calendar/]
+*Wikipedia on GC: [https://en.wikipedia.org/wiki/Gregorian_calendar]

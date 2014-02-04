@@ -2,7 +2,7 @@
 *Naming and overview: [http://www.realelvish.net/calendars_of_arda.php]
 *Steward's reckoning: [http://tolkiengateway.net/wiki/Stewards%27_Reckoning]
 *Reference 2 (see site): [http://www.elvish.org/gwaith/calendars.htm]
-*Durin's Day [http://lalaith.vpsurf.de/Tolkien/Durin's_Day.html]
+*Durin's Day: [http://lalaith.vpsurf.de/Tolkien/Durin's_Day.html]
 
 =Tengwar=
 *Detailed mapping of Tengwar Annatar: [http://www.azfonts.net/load_font/tnganb.html]
@@ -23,4 +23,4 @@
 *[http://calendars.wikia.com/wiki/Main_Page]
 
 =Moon phase calculation=
-http://www.abecedarical.com/zenosamples/zs_lunarphasecalc.html
+*[http://www.abecedarical.com/zenosamples/zs_lunarphasecalc.html]

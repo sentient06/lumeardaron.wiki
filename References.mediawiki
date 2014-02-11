@@ -25,3 +25,14 @@
 
 ==Moon phase calculation==
 *[http://www.abecedarical.com/zenosamples/zs_lunarphasecalc.html]
+*[http://www.timeanddate.com/calendar/aboutmoonphases.html]
+*[http://www.timeanddate.com/worldclock/astronomy.html?n=136&month=1&year=2014&obj=moon&afl=-1&day=1]
+*[http://www.timeanddate.com/calendar/moonphases.html?year=&n=136]
+
+==Algorithms==
+*Moon phases: [http://macscripter.net/viewtopic.php?id=41548&action=new]
+*Astronomical algorithms by Jean Meeus: [https://github.com/soniakeys/meeus]
+
+===Related concepts===
+*Earth radius: [https://en.wikipedia.org/wiki/Earth_radius]
+*Horner scheme: [https://en.wikipedia.org/wiki/Horner's_method]

@@ -33,6 +33,7 @@
 *Moon phases: [http://macscripter.net/viewtopic.php?id=41548&action=new]
 *Astronomical algorithms by Jean Meeus: [https://github.com/soniakeys/meeus]
 *Hebrew calendar: [http://www.opensource.apple.com/source/apache_mod_php/apache_mod_php-4.3/php/ext/calendar/jewish.c]
+*Hebrew calendar description from NASA: [http://www-spof.gsfc.nasa.gov/stargaze/Sjewcale.htm]
 
 ===Related concepts===
 *Earth radius: [https://en.wikipedia.org/wiki/Earth_radius]

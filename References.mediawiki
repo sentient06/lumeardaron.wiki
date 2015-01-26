@@ -11,6 +11,7 @@
 *Detailed mapping of Tengwar Annatar: [http://www.azfonts.net/load_font/tnganb.html]
 *Unicode reference: [http://jrgraphix.net/r/Unicode/0020-007F]
 *Unicode mappings of special characters to use in JavaScript for proper tengwar rendering:[http://www.onjava.com/pub/a/actionscript/excerpts/actionscript-for-flash/appendix-b.html]
+*Quick font reference: [http://www.dafont.com/tengwar-annatar.font]
 
 ==Languages==
 *Quenya reference for general grammar:[http://folk.uib.no/hnohf/quenya.htm]

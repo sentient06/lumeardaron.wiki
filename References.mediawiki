@@ -8,6 +8,7 @@
 *Dwarves reckoning: [http://dwarrowscholar.mymiddleearth.com/2012/04/27/the-dwarrow-calendar/]
 
 ==Tengwar==
+*Tengwar for English: [http://greenbooks.theonering.net/ostadan/files/writing.pdf]
 *Detailed mapping of Tengwar Annatar: [http://www.azfonts.net/load_font/tnganb.html]
 *Unicode reference: [http://jrgraphix.net/r/Unicode/0020-007F]
 *Unicode mappings of special characters to use in JavaScript for proper tengwar rendering:[http://www.onjava.com/pub/a/actionscript/excerpts/actionscript-for-flash/appendix-b.html]
